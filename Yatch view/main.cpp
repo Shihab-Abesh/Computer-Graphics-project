@@ -2,7 +2,6 @@
 #include <GL/glut.h>
 #include <math.h>
 #include <cmath>
-#include<mmsystem.h>
 #define PI 3.14159265358979323846
 //......................Required variable for ship animation and Translation ...........................//
 int currentScenario = 1;
